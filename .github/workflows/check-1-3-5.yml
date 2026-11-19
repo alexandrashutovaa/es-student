@@ -1,5 +1,4 @@
 name: 1.3.5 Модуль светодиода
-
 on:
   push:
   workflow_dispatch:

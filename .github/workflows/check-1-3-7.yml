@@ -1,5 +1,4 @@
 name: 1.3.7 Паспорт устройства
-
 on:
   push:
   workflow_dispatch:
